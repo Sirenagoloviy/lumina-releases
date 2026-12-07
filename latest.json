@@ -1,16 +1,18 @@
 {
-    "version":  "1.7.4",
-    "publishedAt":  "2026-12-07T15:56:08Z",
+    "version":  "1.7.5",
+    "publishedAt":  "2026-12-07T16:18:48Z",
     "notes":  [
-                  "Fixed missing bundled wallpapers after an update: they are restored automatically and a broken library file heals itself from the bundled assets.",
-                  "The app now waits for an in-progress install or update to finish before starting, so launching Lumina during an update can no longer corrupt the wallpaper library.",
-                  "Update installs close a running Lumina first and the installer cleans up properly afterwards.",
-                  "Four new still wallpapers: Matterhorn Twilight, Moonlit Lookout, Crimson Fuji, and Sunset Flight (bundled with the 1.7.3 installer).",
-                  "Still wallpapers apply in Eco and Gaming modes; only animated wallpapers require Balanced or higher."
+                  "Bundled still wallpapers are now labeled Default with the Gaming-mode lightning badge instead of Still.",
+                  "Personal image wallpapers are labeled correctly as Personal in the library and status bar."
               ],
+    "core":  {
+                 "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.5/Lumina-1.7.5-core.zip",
+                 "sha256":  "45ae04c8c0299a32ac3d59d9ed30498d2828542b3a1e6841d29c5bd4c750b21f",
+                 "size":  204327
+             },
     "installer":  {
-                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.4/Lumina-Setup-1.7.4.exe",
-                      "sha256":  "f56646ae07bd25891228ea033138ba5320d438da8d15466e48e11cb06fc26adf",
-                      "size":  405071578
+                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.5/Lumina-Setup-1.7.5.exe",
+                      "sha256":  "d754f92dde568b6dbe680c43b7107a65b556a93f90c3104e0638cda258379ce8",
+                      "size":  405062810
                   }
 }
