@@ -1,15 +1,16 @@
 {
-    "version":  "1.7.3",
-    "publishedAt":  "2026-12-07T15:00:27Z",
+    "version":  "1.7.4",
+    "publishedAt":  "2026-12-07T15:56:08Z",
     "notes":  [
-                  "Four new still wallpapers: Matterhorn Twilight, Moonlit Lookout, Crimson Fuji, and Sunset Flight.",
-                  "Still wallpapers now apply in Eco and Gaming modes; only animated wallpapers require Balanced or higher.",
-                  "Bundled wallpaper updates install with the full installer so existing libraries receive the new artwork.",
-                  "Your existing wallpapers, favorites, playlists, and settings are preserved."
+                  "Fixed missing bundled wallpapers after an update: they are restored automatically and a broken library file heals itself from the bundled assets.",
+                  "The app now waits for an in-progress install or update to finish before starting, so launching Lumina during an update can no longer corrupt the wallpaper library.",
+                  "Update installs close a running Lumina first and the installer cleans up properly afterwards.",
+                  "Four new still wallpapers: Matterhorn Twilight, Moonlit Lookout, Crimson Fuji, and Sunset Flight (bundled with the 1.7.3 installer).",
+                  "Still wallpapers apply in Eco and Gaming modes; only animated wallpapers require Balanced or higher."
               ],
     "installer":  {
-                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.3/Lumina-Setup-1.7.3.exe",
-                      "sha256":  "7331c7ef5f781b4bb32213a156119b8a12c43d16c541dc49293df987833db41e",
-                      "size":  405069954
+                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.4/Lumina-Setup-1.7.4.exe",
+                      "sha256":  "f56646ae07bd25891228ea033138ba5320d438da8d15466e48e11cb06fc26adf",
+                      "size":  405071578
                   }
 }
