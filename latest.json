@@ -1,23 +1,15 @@
 {
-    "version":  "1.7.2",
-    "publishedAt":  "2026-12-07T13:49:56Z",
+    "version":  "1.7.3",
+    "publishedAt":  "2026-12-07T15:00:27Z",
     "notes":  [
-                  "Automatic updates now use the live Lumina release server.",
-                  "Animated wallpapers now require Balanced or Quality performance mode. Eco and Gaming allow still wallpapers only.",
-                  "Fixed reopening Lumina from the shortcut after closing it while a live wallpaper is running.",
-                  "Accent color themes: Blue, Red, Yellow, Orange, Purple, White and Black.",
-                  "New Windows installer with custom install folder, desktop and Start Menu shortcuts, and an optional startup entry.",
-                  "Apps \u0026 Features uninstaller that keeps your wallpapers, playlists, favorites and settings by default.",
-                  "Automatic updates with background downloads, changelog, Restart \u0026 Update, and install-on-quit."
+                  "Four new still wallpapers: Matterhorn Twilight, Moonlit Lookout, Crimson Fuji, and Sunset Flight.",
+                  "Still wallpapers now apply in Eco and Gaming modes; only animated wallpapers require Balanced or higher.",
+                  "Bundled wallpaper updates install with the full installer so existing libraries receive the new artwork.",
+                  "Your existing wallpapers, favorites, playlists, and settings are preserved."
               ],
-    "core":  {
-                 "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.2/Lumina-1.7.2-core.zip",
-                 "sha256":  "6f32e591bfffaa8269a02fe7636983eaff095526e09c1db89693a29f9b27d950",
-                 "size":  202739
-             },
     "installer":  {
-                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.2/Lumina-Setup-1.7.2.exe",
-                      "sha256":  "9f71c413890e4f860a66227c1c392a6a2d7339bb936cd105235f27ad29fe5e79",
-                      "size":  403408243
+                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.3/Lumina-Setup-1.7.3.exe",
+                      "sha256":  "7331c7ef5f781b4bb32213a156119b8a12c43d16c541dc49293df987833db41e",
+                      "size":  405069954
                   }
 }
