@@ -1,0 +1,23 @@
+{
+    "version":  "1.7.2",
+    "publishedAt":  "2026-12-07T13:49:56Z",
+    "notes":  [
+                  "Automatic updates now use the live Lumina release server.",
+                  "Animated wallpapers now require Balanced or Quality performance mode. Eco and Gaming allow still wallpapers only.",
+                  "Fixed reopening Lumina from the shortcut after closing it while a live wallpaper is running.",
+                  "Accent color themes: Blue, Red, Yellow, Orange, Purple, White and Black.",
+                  "New Windows installer with custom install folder, desktop and Start Menu shortcuts, and an optional startup entry.",
+                  "Apps \u0026 Features uninstaller that keeps your wallpapers, playlists, favorites and settings by default.",
+                  "Automatic updates with background downloads, changelog, Restart \u0026 Update, and install-on-quit."
+              ],
+    "core":  {
+                 "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.2/Lumina-1.7.2-core.zip",
+                 "sha256":  "6f32e591bfffaa8269a02fe7636983eaff095526e09c1db89693a29f9b27d950",
+                 "size":  202739
+             },
+    "installer":  {
+                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.2/Lumina-Setup-1.7.2.exe",
+                      "sha256":  "9f71c413890e4f860a66227c1c392a6a2d7339bb936cd105235f27ad29fe5e79",
+                      "size":  403408243
+                  }
+}
