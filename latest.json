@@ -1,18 +1,17 @@
 {
-    "version":  "1.7.5",
-    "publishedAt":  "2026-12-07T16:18:48Z",
+    "version":  "1.7.6",
+    "publishedAt":  "2026-12-24T18:00:44Z",
     "notes":  [
-                  "Bundled still wallpapers are now labeled Default with the Gaming-mode lightning badge instead of Still.",
-                  "Personal image wallpapers are labeled correctly as Personal in the library and status bar."
+                  "Playing wallpapers no longer appear in the Windows media overlay and volume controls."
               ],
     "core":  {
-                 "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.5/Lumina-1.7.5-core.zip",
-                 "sha256":  "45ae04c8c0299a32ac3d59d9ed30498d2828542b3a1e6841d29c5bd4c750b21f",
-                 "size":  204327
+                 "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.6/Lumina-1.7.6-core.zip",
+                 "sha256":  "0c60712b90fe948eb3136b1467f44abcc0fd9e83658234e6e59f1362c735e7a6",
+                 "size":  204340
              },
     "installer":  {
-                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.5/Lumina-Setup-1.7.5.exe",
-                      "sha256":  "d754f92dde568b6dbe680c43b7107a65b556a93f90c3104e0638cda258379ce8",
-                      "size":  405062810
+                      "url":  "https://github.com/Sirenagoloviy/lumina-releases/releases/download/v1.7.6/Lumina-Setup-1.7.6.exe",
+                      "sha256":  "d91df0316820777b8c59b8b477505caf33e1a9febe1b72f9e4b15ae13b9a194e",
+                      "size":  405075141
                   }
 }
